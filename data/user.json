@@ -1,0 +1,4 @@
+[
+  { "role": "doctor", "id": "D123", "password": "docpass" },
+  { "role": "patient", "id": "P456", "password": "patpass" }
+]
